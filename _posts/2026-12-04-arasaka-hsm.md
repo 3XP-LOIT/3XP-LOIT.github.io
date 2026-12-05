@@ -186,17 +186,6 @@ A cert alone isn't directly usable with most tooling, so I use certipy's auth mo
 fcf1dd0f08d1068a2f151fd2ec5ecf05
 ```
 
-Domain Admin, box done.
-
-## Chain summary
-
-```
-faraday (initial creds)
-  -> kerberoast alt.svc -> cracked (babygirl1)
-  -> GenericAll on yorinobu -> password reset
-  -> GenericWrite on soulkiller.svc -> targeted kerberoast -> cracked (MYpassword123#)
-  -> ESC1 on AI_Takeover template -> cert as the_emperor -> NT hash
-  -> evil-winrm as the_emperor -> Domain Admin
-```
+We are root!!!
 
 Looking back at it, the whole path is really three separate misconfigurations chained together rather than one single bug. None of these alone would necessarily get you to Domain Admin, but stacked on top of each other they form a direct line from a standard domain user to full compromise. Fixing any one link breaks the chain.
