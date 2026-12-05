@@ -1,9 +1,19 @@
 ---
-title: HTB Arasaka - Active Directory Writeup
+title: Arasaka @ HackSmarter 
 date: 2026-08-06 11:26:00 +0100
-categories: [CTF, Active Directory]
-tags: [kerberoast, targeted-kerberoast, adcs, esc1, genericall, genericwrite, evil-winrm]
+categories: [Active Directory]
+tags: [kerberoast, adcs, evil-winrm]
+image:
+  path: /assets/arasaka.webp
 ---
+
+**Platform:** [HackSmarter](https://www.hacksmarter.org/)
+
+**Lab:** [Arasaka](https://www.hacksmarter.org/courses/f618f837-3060-40a3-81cf-31beeaadf37a/take)
+
+**Difficulty:** Easy
+
+
 
 ## Scenario
 
